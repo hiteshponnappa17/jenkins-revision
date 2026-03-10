@@ -5,8 +5,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git url: 'https://github.com/hiteshponnappa17/jenkins-revision.git',
-                branch : 'main'
+                git url: 'https://github.com/hiteshponnappa17/jenkins-revision.git', branch: 'main'
             }
         }
 
